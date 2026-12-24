@@ -1,0 +1,22 @@
+package digitextractionprogram;
+import java.util.*;
+public class odd_even_sum {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n =sc.nextInt();
+		int odd=0;
+		int even=0;
+		for(int i=0;i<=n;i++) {
+			if(n%2==0) {
+				even=even+i;
+			}else {
+				odd=odd+i;
+			}
+			System.out.println("odd:"+odd);
+			System.out.println("Even:"+even);
+		}
+
+	}
+
+}
